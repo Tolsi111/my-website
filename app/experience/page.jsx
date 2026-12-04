@@ -91,7 +91,7 @@ export default function Experience() {
           }
         });
       },
-      { threshold: 0.1 },
+      { threshold: 0.3 },
     );
 
     spans.forEach((span) => observer.observe(span));
